@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "outDir": "./dist/",
+    "noImplicitAny": true,
+    "module": "ESNext",
+    "target": "es5",
+    "jsx": "react-jsx",
+    "allowJs": true,
+    "moduleResolution": "node",
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": true, // для работы с пакетами, которые используют commonJs, с помощью import
+    "baseUrl": ".", // путь до базовой директории
+    "paths": {
+      "@/*": ["./src/*"] // для того, чтобы ts знал про алиасы
+    }
+  },
+  "ts-node": {
+    "compilerOptions": {
+      "module": "CommonJS"
+    }
+  },
+  "include": ["src", "**/*.d.ts"]
+}
